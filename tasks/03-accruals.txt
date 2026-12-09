@@ -1,0 +1,4 @@
+Prepare December 31 adjusting journal entries (debit/credit, accounts, amounts) for a calendar-year small business (sample data):
+1. December electricity bill of $1,840 received on January 10.
+2. Bi-weekly payroll of $22,000 gross covers 10 working days; 3 of those working days (Dec 29-31) fall in December and will be paid in January.
+3. A 12-month insurance policy costing $12,000 was paid October 1 and recorded as Prepaid Insurance. Record December's expense.
