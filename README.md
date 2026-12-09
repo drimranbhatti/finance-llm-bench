@@ -6,6 +6,8 @@ Accounting and CPA firms want AI that keeps client data private, on their own co
 
 Maintained by **Dr. Muhammad Imran Bhatti, PhD, FCMA**, MIB AI Labs / [MIB Financial Management](https://mibfms.com).
 
+📚 **My books:** the *50 AI Agents* series for finance professionals at [50aiagents.us](https://50aiagents.us)
+
 ## Results (December 2026, MacBook Air M5, 16 GB)
 
 | Task | Qwen 3.5 9B | Qwen 3.5 4B |
@@ -37,5 +39,7 @@ All task data is made up. No client data is used.
 - Large spreadsheet tasks (100K-row GL exports)
 
 Want a private AI setup for your firm? Contact via [mibfms.com](https://mibfms.com) or [LinkedIn](https://linkedin.com/in/drimranbhatti).
+
+📚 More AI for finance: the *50 AI Agents* books at [50aiagents.us](https://50aiagents.us)
 
 License: MIT
