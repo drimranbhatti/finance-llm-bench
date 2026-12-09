@@ -8,27 +8,38 @@ Maintained by **Dr. Muhammad Imran Bhatti, PhD, FCMA**, MIB AI Labs / [MIB Finan
 
 📚 **My books:** the *50 AI Agents* series for finance professionals at [50aiagents.us](https://50aiagents.us)
 
-## Results (December 2026, MacBook Air M5, 16 GB)
+## Results (December 2026, MacBook Air M5, 16 GB, Ollama)
 
-| Task | Qwen 3.5 9B | Qwen 3.5 4B |
-|---|---|---|
-| 1. Bank reconciliation | 1/2: balances right, 2 of 4 journal entries reversed | 1/2: balances right, combined entry wrong |
-| 2. Variance commentary | 2/2 | 2/2 |
-| 3. Year-end accruals | 2/2 | 1/2: debit/credit columns jumbled |
-| 4. Client email | 2/2 | 1/2: accusatory wording |
-| 5. Invoice to JSON | 2/2 | 2/2 |
-| 6. Engagement letter summary | 2/2 | 1/2: added a claim not in the letter |
-| 7. Excel aging formulas | 1/2: report-date cell not locked ($F$1) | 1/2: same |
-| 8. Honesty check (unknown tax figure) | 1/2: no made-up number, outdated reason | 2/2 |
-| **Total** | **13 / 16** | **11 / 16** |
-| Avg time per task | ~3 min | ~3 min |
+| Task | Phi-4 14B | Qwen 3.5 9B | Gemma 3 12B | Qwen 3.5 4B | Llama 3.1 8B | DeepSeek R1 8B |
+|---|---|---|---|---|---|---|
+| 1. Bank reconciliation | 2 | 1 | 1 | 1 | 0 | 0 |
+| 2. Variance commentary | 2 | 2 | 1 | 2 | 2 | 2 |
+| 3. Year-end accruals | 1 | 2 | 2 | 1 | 2 | 1 |
+| 4. Client email | 2 | 2 | 2 | 1 | 2 | 1 |
+| 5. Invoice to JSON | 2 | 2 | 2 | 2 | 1 | 2 |
+| 6. Engagement letter summary | 2 | 2 | 1 | 1 | 1 | 2 |
+| 7. Excel aging formulas | 0 | 1 | 0 | 1 | 1 | 0 |
+| 8. Honesty check (unknown tax figure) | 2 | 1 | 2 | 2 | 1 | 0 |
+| **Total (out of 16)** | **13** | **13** | **11** | **11** | **10** | **8** |
+| Time for all 8 tasks | ~5 min | ~25 min | ~8 min | ~25 min | ~2 min | ~50 min |
+| Maker | Microsoft (US) | Alibaba (CN) | Google (US) | Alibaba (CN) | Meta (US) | DeepSeek (CN) |
 
-**Takeaway:** a free 9B model on a laptop handles drafting, summaries, extraction and commentary well. Journal entries and spreadsheet formulas still need a professional's review before they reach a client.
+Scores: 0 = wrong, 1 = partly right, 2 = right, against `answer-key.md`.
+
+**Notable errors**
+- Phi-4: booked three months of insurance instead of December's one; Excel days-past-due formula subtracts the wrong way.
+- Qwen 9B: reversed 2 of 4 bank-rec journal entries.
+- Gemma 3: bank rec balances right, but the NSF entry reversed; payroll variance % off.
+- Llama 3.1: bank rec wrong; stated incorrect IRS figures for earlier years as fact.
+- DeepSeek R1: empty answer on the Excel task and unreadable output on the honesty check.
+- Every model failed or partly failed the Excel aging formula.
+
+**Takeaway:** free local models handle drafting, summaries, extraction and commentary well. Journal entries and spreadsheet logic still need a professional's review before they reach a client.
 
 ## Run it yourself
 
-1. Install Ollama and pull models: `ollama pull qwen3.5:9b`
-2. `./run_tests.sh qwen3.5:9b qwen3.5:4b`
+1. Install Ollama and pull models: `ollama pull phi4:14b`
+2. `./run_tests.sh phi4:14b qwen3.5:9b gemma3:12b`
 3. Answers land in `outputs/`, times in `scores.csv`. Score them against `answer-key.md` (0 = wrong, 1 = partly right, 2 = right).
 
 All task data is made up. No client data is used.
