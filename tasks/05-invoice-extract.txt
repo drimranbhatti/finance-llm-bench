@@ -1,0 +1,7 @@
+Extract these fields from the invoice text below and return ONLY valid JSON with keys: vendor, invoice_number, invoice_date, due_date, subtotal, tax, total, line_items (list of {description, qty, unit_price, amount}).
+INVOICE TEXT (sample):
+Greenleaf Office Supply Inc. | Invoice No. GL-20931 | Date: 11/18/2026 | Terms: Net 30
+2 x Toner cartridge HP 58A @ 89.99 = 179.98
+5 x Copy paper case @ 42.50 = 212.50
+1 x Desk organizer @ 24.00 = 24.00
+Subtotal 416.48 | Sales tax 6% 24.99 | Total due 441.47
