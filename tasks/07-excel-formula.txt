@@ -1,0 +1,2 @@
+In Excel, column A has invoice numbers, column B has invoice due dates, column C has open amounts. Cell F1 holds the report date.
+Give me: (1) a formula for D2 showing days past due (0 if not yet due), and (2) a formula for E2 that labels the aging bucket as "Current", "1-30", "31-60", "61-90" or "90+". Explain each formula in one line.
