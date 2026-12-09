@@ -1,0 +1,10 @@
+You are an accountant. Prepare a December 31 bank reconciliation for ABC Bakery LLC (sample data).
+- Balance per bank statement: $48,215.40
+- Balance per books (cash GL): $45,902.15
+- Outstanding checks: #1045 $1,250.00 and #1048 $3,480.75
+- Deposit in transit: $2,600.00
+- Bank service fee not yet recorded in books: $35.00
+- Interest earned not yet recorded in books: $12.50
+- Customer check returned NSF, not yet recorded: $185.00
+- A customer deposit of $1,390.00 was recorded in the books as $1,000.00
+Show the adjusted bank balance, the adjusted book balance, and the journal entries needed. Show your math.
