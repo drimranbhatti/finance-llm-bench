@@ -1,0 +1,8 @@
+Write short CFO variance commentary (5 bullets max, plain English, for a small-business owner) for Q4 (sample data):
+Line | Budget | Actual
+Revenue | 120,000 | 108,400
+Payroll | 60,000 | 64,800
+Software | 4,000 | 6,250
+Rent | 9,000 | 9,000
+Net income | 47,000 | 28,350
+Give $ and % variance for each line, say which are favorable/unfavorable, and suggest 2 actions.
